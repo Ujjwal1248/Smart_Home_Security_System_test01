@@ -10,3 +10,4 @@ opencv-contrib-python
 twilio
 python-dotenv
 Flask-CORS
+ffmpeg
